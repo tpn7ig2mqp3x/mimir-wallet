@@ -496,3 +496,5 @@
 * The following workspace dependencies were updated
   * dependencies
     * @mimir-wallet/dev bumped to 1.21.0
+
+<!-- Auto-update: 2025-10-17T08:54:44.862209 -->
