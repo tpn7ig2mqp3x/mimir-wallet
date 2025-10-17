@@ -1,5 +1,31 @@
 # Changelog
 
+## [3.0.0](https://github.com/tpn7ig2mqp3x/mimir-wallet/compare/service-v2.32.0...service-v3.0.0) (2025-10-17)
+
+
+### ⚠ BREAKING CHANGES
+
+* implement omni-chain support with multi-network balances and transactions ([#198](https://github.com/tpn7ig2mqp3x/mimir-wallet/issues/198))
+
+### Features
+
+* add bounty manager dapp support for paseo chain ([#181](https://github.com/tpn7ig2mqp3x/mimir-wallet/issues/181)) ([f86ba22](https://github.com/tpn7ig2mqp3x/mimir-wallet/commit/f86ba22d88b91123abf37105e88354e40acc0925))
+* Add cross-chain calldata display component ([#291](https://github.com/tpn7ig2mqp3x/mimir-wallet/issues/291)) ([24efcf1](https://github.com/tpn7ig2mqp3x/mimir-wallet/commit/24efcf1484dc2315cec287c2ee24d5d94a8da475))
+* Add dry run API support for transaction simulation ([#207](https://github.com/tpn7ig2mqp3x/mimir-wallet/issues/207)) ([1cac514](https://github.com/tpn7ig2mqp3x/mimir-wallet/commit/1cac5148adda57eda8ffd98e01c093f48e3f9fbe))
+* Add notification center feature ([#282](https://github.com/tpn7ig2mqp3x/mimir-wallet/issues/282)) ([c8e1531](https://github.com/tpn7ig2mqp3x/mimir-wallet/commit/c8e1531dbef0956d513b2ecd6388f540c07541f6))
+* Add proposer management for multisig members and enable propose transaction submission ([#171](https://github.com/tpn7ig2mqp3x/mimir-wallet/issues/171)) ([59ff99c](https://github.com/tpn7ig2mqp3x/mimir-wallet/commit/59ff99c7480b81b83836f004c72431df8fd1ac71))
+* Add remote proxy support ([#236](https://github.com/tpn7ig2mqp3x/mimir-wallet/issues/236)) ([53618bd](https://github.com/tpn7ig2mqp3x/mimir-wallet/commit/53618bd23cd84ed9141a0409e4a88501e5f08286))
+* add transaction subscription functionality ([#213](https://github.com/tpn7ig2mqp3x/mimir-wallet/issues/213)) ([529fc0e](https://github.com/tpn7ig2mqp3x/mimir-wallet/commit/529fc0e6411b32c0c7e0dbade6e4386ad5ea9804))
+* Add zkVerify testnet supported ([#251](https://github.com/tpn7ig2mqp3x/mimir-wallet/issues/251)) ([f728f22](https://github.com/tpn7ig2mqp3x/mimir-wallet/commit/f728f223109f01e9d59f2950b1fd4e945a952efa))
+* implement omni-chain support with multi-network balances and transactions ([#198](https://github.com/tpn7ig2mqp3x/mimir-wallet/issues/198)) ([f3256a8](https://github.com/tpn7ig2mqp3x/mimir-wallet/commit/f3256a8016ffe9bf3aea3af990dfbe96f491bf36))
+* Improve UI display and user experience ([#218](https://github.com/tpn7ig2mqp3x/mimir-wallet/issues/218)) ([c5defa0](https://github.com/tpn7ig2mqp3x/mimir-wallet/commit/c5defa0b0d27a0830db576dd58748dc6430243ea))
+* Optimize balance retrieval logic ([#311](https://github.com/tpn7ig2mqp3x/mimir-wallet/issues/311)) ([50433a6](https://github.com/tpn7ig2mqp3x/mimir-wallet/commit/50433a6e3f34b259f46c55550299943208ff281d))
+* remove assethub next westend network ([#232](https://github.com/tpn7ig2mqp3x/mimir-wallet/issues/232)) ([eb6ac0b](https://github.com/tpn7ig2mqp3x/mimir-wallet/commit/eb6ac0bcf648f1df1fcd9f923b9b99dfd7a967dd))
+* remove batch restore functionality ([#204](https://github.com/tpn7ig2mqp3x/mimir-wallet/issues/204)) ([f204dc1](https://github.com/tpn7ig2mqp3x/mimir-wallet/commit/f204dc10178b066e579e90db81a17416b17b592b))
+* subscribe wallet accounts changed ([#176](https://github.com/tpn7ig2mqp3x/mimir-wallet/issues/176)) ([c0db2ad](https://github.com/tpn7ig2mqp3x/mimir-wallet/commit/c0db2ad96f1ebd3ea1723a19bbb5b89cfe4cc4fc))
+* **ui:** enhance transaction components and improve user experience ([#261](https://github.com/tpn7ig2mqp3x/mimir-wallet/issues/261)) ([422977e](https://github.com/tpn7ig2mqp3x/mimir-wallet/commit/422977e73c82ed19b50f85b5603ea3ec3681500a))
+* **ui:** refactor create multisig UX with responsive design and step wizard ([#267](https://github.com/tpn7ig2mqp3x/mimir-wallet/issues/267)) ([f6b0bd0](https://github.com/tpn7ig2mqp3x/mimir-wallet/commit/f6b0bd025cc388bae74ec09b7b8fc85f7d452947))
+
 ## [2.32.0](https://github.com/mimir-labs/mimir-wallet/compare/service-v2.31.0...service-v2.32.0) (2025-10-14)
 
 
